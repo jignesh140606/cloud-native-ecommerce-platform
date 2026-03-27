@@ -11,7 +11,7 @@ const { createProxyMiddleware } = require('http-proxy-middleware');
 // Import routes and middleware
 const routes = require('./routes');
 const { authenticateToken, optionalAuth } = require('./middleware/auth');
-const errorHandler = require('./middleware/errorHandler');
+const { errorHandler } = require('./middleware/errorHandler');
 
 // Create Express app
 const app = express();

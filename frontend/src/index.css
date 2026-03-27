@@ -4,10 +4,6 @@
 
 /* Custom base styles */
 @layer base {
-  * {
-    @apply border-border;
-  }
-
   html {
     @apply scroll-smooth;
   }

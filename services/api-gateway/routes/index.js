@@ -1,8 +1,8 @@
 const express = require('express');
 const router = express.Router();
 const axios = require('axios');
-const { authenticateToken, optionalAuth } = require('./middleware/auth');
-const { catchAsync } = require('./middleware/errorHandler');
+const { authenticateToken, optionalAuth } = require('../middleware/auth');
+const { catchAsync } = require('../middleware/errorHandler');
 
 // Service URLs
 const userServiceUrl = process.env.USER_SERVICE_URL || 'http://localhost:3001';

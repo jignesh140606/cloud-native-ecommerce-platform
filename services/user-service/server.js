@@ -12,7 +12,7 @@ const winston = require('winston');
 const authRoutes = require('./routes/authRoutes');
 
 // Import middleware
-const errorHandler = require('./middleware/errorHandler');
+const { errorHandler } = require('./middleware/errorHandler');
 
 // Create Express app
 const app = express();
