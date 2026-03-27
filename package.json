@@ -1,0 +1,53 @@
+{
+  "name": "cloud-native-ecommerce-platform",
+  "version": "1.0.0",
+  "description": "A production-ready microservices-based e-commerce platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently --prefix-colors cyan,blue,magenta,yellow,green \"npm run start:gateway\" \"npm run start:user\" \"npm run start:product\" \"npm run start:order\" \"npm run start:frontend\"",
+    "start:gateway": "cd services/api-gateway && npm start",
+    "start:user": "cd services/user-service && npm start",
+    "start:product": "cd services/product-service && npm start",
+    "start:order": "cd services/order-service && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd services/api-gateway && npm install && cd ../user-service && npm install && cd ../product-service && npm install && cd ../order-service && npm install && cd ../../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "clean": "rimraf node_modules services/*/node_modules frontend/node_modules",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": [
+    "microservices",
+    "ecommerce",
+    "nodejs",
+    "react",
+    "mongodb",
+    "jwt",
+    "express",
+    "tailwindcss",
+    "cloud-native",
+    "docker",
+    "kubernetes"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0",
+    "rimraf": "^3.0.2",
+    "nodemon": "^2.0.20"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/cloud-native-ecommerce-platform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/cloud-native-ecommerce-platform/issues"
+  },
+  "homepage": "https://github.com/yourusername/cloud-native-ecommerce-platform#readme"
+}
